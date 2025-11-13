@@ -8,11 +8,12 @@ This project uses a custom `Pizza` class to practice object-oriented programming
 - Remove toppings with error handling  
 - Print a full summary of the pizza order  
 
-## What You Learn
+## Concepts Demonstrated
 
-- Building classes and objects
-- Using instance attributes
-- Writing methods
-- Working with lists
-- Handling errors with try/except
-- Organizing code with OOP principles
+- Object-oriented programming
+- Class creation and instantiation
+- Instance attributes
+- Methods and behavior encapsulation
+- List operations and data management
+- Error handling with try/except
+- Organizing code using OOP structure
